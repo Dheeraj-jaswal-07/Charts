@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Poppins", sans-serif;
+    cursor: default;
+  }
+}
+
+@layer components {
+  .sidebar {
+    width: 20%;
+    height: 1311;
+    opacity: 1;
+    background-color: white;
+  }
+  .logo-name {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 150%;
+    letter-spacing: 0px;
+  }
+  .sidebar-2-component {
+    width: 252;
+    height: 624;
+    top: 155px;
+    left: 46px;
+    angle: 0 deg;
+    opacity: 1;
+  }
+  .sidebar-dashboard {
+    width: full;
+    height: 55px;
+    top: 155px;
+    left: 46px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 16px;
+    padding-top: 16px;
+    padding-right: 24px;
+    padding-bottom: 16px;
+    padding-left: 24px;
+    gap: 24px;
+    background-color: #5d5fef;
+  }
+  .sidebar-dashboard-text {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .sidebar-3-component {
+    width: full;
+    height: 261px;
+    top: 915px;
+    left: 54px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 20px;
+    background-image: url("./assets/Images/Background.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+  .sidebar-3-getPro {
+    width: 136px;
+    height: 40;
+    opacity: 1;
+    gap: 10px;
+    border-radius: 8px;
+    padding: 8px;
+  }
+  .navbar-search {
+    width: 513;
+    height: 50px;
+    top: 30px;
+    left: 792px;
+    angle: 0 deg;
+    opacity: 1;
+    padding-top: 2px;
+    padding-right: 32px;
+    padding-bottom: 2px;
+    padding-left: 24px;
+    gap: 8px;
+    border-radius: 16px;
+  }
+  .navbar-lang {
+    width: 189;
+    height: 60;
+    top: 30px;
+    left: 1347px;
+    opacity: 1;
+    padding-right: 16px;
+    padding-left: 16px;
+    gap: 16px;
+  }
+  .navbar-ring {
+    width: 48px;
+    height: 48px;
+    opacity: 1;
+    border-radius: 8px;
+    background-color: #fffaf1;
+    /* border-color: #FFFAF1;
+    border-style: none; */
+  }
+  .today-sales {
+    width: 550px;
+    height: 348;
+    top: 152px;
+    left: 377px;
+    border-radius: 20px;
+    border-width: 5px;
+    border-color: #f8f9fa;
+    angle: 0 deg;
+    opacity: 1;
+  }
+  .visitor-insights {
+    width: 480px;
+    height: 348;
+    opacity: 1;
+    border-radius: 20px;
+    border-width: 5px;
+    border-color: #f8f9fa;
+  }
+}
+
+@theme {
+  --container-container: 80%;
+  --container-container-hero: 100%;
+
+  /* colors */
+  --color-primary-900: #5d5fef;
+  --color-blue-grey-900: #151d48;
+  --color-blue-grey-700: #737791;
+  --color-blue-grey-300: #f9fafb;
+}
